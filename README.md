@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/about.svg" alt="Étudiant en développement web à l'IIM, avec un bagage en cybersécurité : je garde la sécurité en tête quand je code. Objectif : devenir polyvalent en front et back-end, de la maquette Figma jusqu'à la mise en ligne. Région parisienne." width="100%"/>
+  <img src="./assets/about.svg" alt="Étudiant en développement web à l'IIM, avec un bagage en cybersécurité. Objectif : devenir polyvalent en front et back-end, de la maquette Figma jusqu'à la mise en ligne. Région parisienne." width="100%"/>
 </p>
 
 <p align="center">
