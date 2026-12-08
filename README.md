@@ -2,11 +2,9 @@
   <img src="./assets/terminal.svg" alt="sxwnrld@github — neofetch" width="100%"/>
 </p>
 
-### `$ cat about.md`
-
-> Étudiant en développement web à l'**IIM**, avec un bagage en **cybersécurité** (NEXA) : je garde la sécurité en tête quand je code.<br>
-> Objectif : devenir polyvalent en **front & back-end**, de la maquette Figma jusqu'à la mise en ligne.<br>
-> 📍 Région parisienne · 🔎 **En recherche de stage**
+<p align="center">
+  <img src="./assets/about.svg" alt="Étudiant en développement web à l'IIM, avec un bagage en cybersécurité (NEXA) : je garde la sécurité en tête quand je code. Objectif : devenir polyvalent en front et back-end, de la maquette Figma jusqu'à la mise en ligne. Région parisienne. En recherche de stage." width="100%"/>
+</p>
 
 <p align="center">
   <img src="./assets/stack.svg" alt="Stack : HTML5, CSS, JavaScript, React, Vue.js, Next.js, Tailwind, PHP, Symfony, Node.js, MySQL, Python, WordPress, VS Code, Git, GitHub, Composer, Figma" width="100%"/>
@@ -21,10 +19,8 @@
 ! 9d04b7a  sec:  analyse du ransomware WannaCry               [cybersécurité · NEXA]
 ```
 
-### `$ git log --graph --3d`
-
 <p align="center">
-  <img src="./profile-3d-contrib/profile-mono.svg" alt="Contributions GitHub en 3D" width="100%"/>
+  <img src="./assets/contributions.svg" alt="Contributions GitHub en 3D sur un an" width="100%"/>
 </p>
 
 ### `$ ssh sxwnrld`

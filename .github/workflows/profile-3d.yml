@@ -1,5 +1,4 @@
-# Génère le graphe de contributions en 3D en noir et blanc (profile-3d-contrib/profile-mono.svg) une fois par jour.
-# Action : https://github.com/yoshi389111/github-profile-3d-contrib (licence MIT)
+# Régénère le graphe de contributions en 3D (assets/contributions.svg) une fois par jour.
 name: GitHub-Profile-3D-Contrib
 
 on:
@@ -13,19 +12,21 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: generate-github-profile-3d-contrib
+    name: generate-contributions-graph
     steps:
       - uses: actions/checkout@v5
-      - uses: yoshi389111/github-profile-3d-contrib@latest
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node scripts/contributions.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-          SETTING_JSON: profile-3d-mono.json
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add -A .
+          git add assets/contributions.svg
           if git commit -m "generated"; then
             git push
           fi
