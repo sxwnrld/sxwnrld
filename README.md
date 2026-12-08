@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/about.svg" alt="Étudiant en développement web à l'IIM, avec un bagage en cybersécurité (NEXA) : je garde la sécurité en tête quand je code. Objectif : devenir polyvalent en front et back-end, de la maquette Figma jusqu'à la mise en ligne. Région parisienne. En recherche de stage." width="100%"/>
+  <img src="./assets/about.svg" alt="Étudiant en développement web à l'IIM, avec un bagage en cybersécurité : je garde la sécurité en tête quand je code. Objectif : devenir polyvalent en front et back-end, de la maquette Figma jusqu'à la mise en ligne. Région parisienne." width="100%"/>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 + a1f3e9c  feat: refonte du site du Collège Les Renardières   [dev · WordPress · Underscores · Figma]
 + 7c2b4d1  feat: refonte du site Curiositiz                   [chef de projet]
 + 3e8a0f5  feat: refonte du site LEXILALA                     [dev]
-! 9d04b7a  sec:  analyse du ransomware WannaCry               [cybersécurité · NEXA]
+! 9d04b7a  sec:  analyse du ransomware WannaCry               [cybersécurité]
 ```
 
 <p align="center">
