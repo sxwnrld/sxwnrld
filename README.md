@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/terminal.svg" alt="sxwnrld@github — neofetch" width="100%"/>
+  <img src="./assets/header.svg" alt="sxwnrld@github — neofetch" width="100%"/>
 </p>
 
 <p align="center">
