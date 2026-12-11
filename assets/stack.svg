@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="648" viewBox="0 0 860 648" role="img" aria-label="Stack : HTML5, CSS, JavaScript, React, Vue.js, Next.js, Tailwind, PHP, Symfony, Node.js, MySQL, Python, WordPress, VS Code, Git, GitHub, Composer, Figma">
-<title>Stack : HTML5, CSS, JavaScript, React, Vue.js, Next.js, Tailwind, PHP, Symfony, Node.js, MySQL, Python, WordPress, VS Code, Git, GitHub, Composer, Figma</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="648" viewBox="0 0 860 648" role="img" aria-label="Stack : HTML5, CSS, JavaScript, React, Vue.js, Next.js, Tailwind, PHP, Symfony, Node.js, MySQL, Python, WordPress, Docker, Git, GitHub, Composer, Figma">
+<title>Stack : HTML5, CSS, JavaScript, React, Vue.js, Next.js, Tailwind, PHP, Symfony, Node.js, MySQL, Python, WordPress, Docker, Git, GitHub, Composer, Figma</title>
 <defs>
   <linearGradient id="g-html5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e97656"/><stop offset="1" stop-color="#c84621"/></linearGradient>
   <linearGradient id="g-css" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4891c6"/><stop offset="1" stop-color="#1264a0"/></linearGradient>
@@ -14,7 +14,7 @@
   <linearGradient id="g-mysql" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d96b6"/><stop offset="1" stop-color="#3c6a8e"/></linearGradient>
   <linearGradient id="g-python" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6394bd"/><stop offset="1" stop-color="#306896"/></linearGradient>
   <linearGradient id="g-wordpress" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5293b1"/><stop offset="1" stop-color="#1d6788"/></linearGradient>
-  <linearGradient id="g-vscode" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3897d7"/><stop offset="1" stop-color="#006bb4"/></linearGradient>
+  <linearGradient id="g-docker" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#54adf1"/><stop offset="1" stop-color="#2084d1"/></linearGradient>
   <linearGradient id="g-git" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3765f"/><stop offset="1" stop-color="#d3462c"/></linearGradient>
   <linearGradient id="g-github" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5d6168"/><stop offset="1" stop-color="#292f36"/></linearGradient>
   <linearGradient id="g-composer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a27b5e"/><stop offset="1" stop-color="#784c2a"/></linearGradient>
@@ -155,12 +155,12 @@
 </g><text x="30" y="462" class="p" xml:space="preserve"><tspan class="u">sxwnrld@github</tspan><tspan class="w">:</tspan><tspan class="bl">~</tspan><tspan class="w">$ ls ~/tools</tspan></text><g class="fl" style="animation-delay:-1.55s">
   <ellipse class="sh" cx="206.0" cy="591.0" rx="34.5" ry="5" style="animation-delay:-1.55s"/>
   <g class="cb" style="animation-delay:-1.55s">
-    <path d="M166.1628316,524 L206.0,547.0 L206.0,575.0 L166.1628316,552 Z" fill="#004c7e" stroke="#0068ad" stroke-width="1"/>
-    <path d="M245.8371684,524 L206.0,547.0 L206.0,575.0 L245.8371684,552 Z" fill="#003356" stroke="#00558f" stroke-width="1"/>
-    <path d="M206.0,501.0 L245.8371684,524 L206.0,547.0 L166.1628316,524 Z" fill="url(#g-vscode)" stroke="#73b6e3" stroke-width="1.2"/>
-    <g transform="matrix(1.6599,0.9583,-1.6599,0.9583,206.00,501.00)"><g transform="translate(4.56,4.56) scale(0.62)" fill="#ffffff"><path d="M8.7 16.6 4.1 12l4.6-4.6L7.3 6l-6 6 6 6zm6.6 0 4.6-4.6-4.6-4.6L16.7 6l6 6-6 6z"/></g></g>
+    <path d="M166.1628316,524 L206.0,547.0 L206.0,575.0 L166.1628316,552 Z" fill="#165d93" stroke="#1f80c9" stroke-width="1"/>
+    <path d="M245.8371684,524 L206.0,547.0 L206.0,575.0 L245.8371684,552 Z" fill="#0f3f64" stroke="#1969a6" stroke-width="1"/>
+    <path d="M206.0,501.0 L245.8371684,524 L206.0,547.0 L166.1628316,524 Z" fill="url(#g-docker)" stroke="#87c5f5" stroke-width="1.2"/>
+    <g transform="matrix(1.6599,0.9583,-1.6599,0.9583,206.00,501.00)"><g transform="translate(4.56,4.56) scale(0.62)" fill="#ffffff"><path d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z"/></g></g>
   </g>
-  <text x="206.0" y="615.0" class="lb">VS Code</text>
+  <text x="206.0" y="615.0" class="lb">Docker</text>
 </g><g class="fl" style="animation-delay:-1.90s">
   <ellipse class="sh" cx="318.0" cy="591.0" rx="34.5" ry="5" style="animation-delay:-1.90s"/>
   <g class="cb" style="animation-delay:-1.90s">

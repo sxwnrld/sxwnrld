@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg" alt="Stack : HTML5, CSS, JavaScript, React, Vue.js, Next.js, Tailwind, PHP, Symfony, Node.js, MySQL, Python, WordPress, VS Code, Git, GitHub, Composer, Figma" width="100%"/>
+  <img src="./assets/stack.svg" alt="Stack : HTML5, CSS, JavaScript, React, Vue.js, Next.js, Tailwind, PHP, Symfony, Node.js, MySQL, Python, WordPress, Docker, Git, GitHub, Composer, Figma" width="100%"/>
 </p>
 
 ### `$ git log --oneline ~/projets`
